@@ -1225,8 +1225,8 @@
         "active": true
       }
     ],
-    "current": 5,
-    "round": 8,
+    "current": -1,
+    "round": 0,
     "scene": "f-hukar"
   },
   "lvl": 3,
