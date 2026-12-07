@@ -1239,7 +1239,10 @@
       "a1-gaius-paleis": "klaar",
       "a1-anora-keuze": "klaar",
       "a1-baenor": "skip",
-      "a1-basilisken": "skip"
+      "a1-basilisken": "skip",
+      "a1-z-dwergen": "open",
+      "a1-z-claus": "klaar",
+      "a1-z-festival": "skip"
     },
     "chk": {
       "a1-thericles": {
