@@ -1242,7 +1242,10 @@
       "a1-z-dwergen": "open",
       "a1-z-claus": "klaar",
       "a1-z-festival": "skip",
-      "a1-z-geruchten": "klaar"
+      "a1-z-geruchten": "klaar",
+      "a1-rots": "klaar",
+      "a1-feest": "klaar",
+      "a1-volkan": "klaar"
     },
     "chk": {
       "a1-thericles": {
