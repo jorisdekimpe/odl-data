@@ -1401,6 +1401,15 @@
       "bron": "Volkan's Hall — om de fouillering voor het offer te omzeilen",
       "sessie": "7",
       "t": 1794484036975
+    },
+    {
+      "id": "a1-feest:pythors-hammer",
+      "n": "Pythor's Hammer",
+      "bij": "party",
+      "bron": "Scène: Feest bij de koning",
+      "sessie": "8",
+      "t": 1796674538204,
+      "mi": "pythors-hammer"
     }
   ]
 }
