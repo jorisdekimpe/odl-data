@@ -1234,7 +1234,12 @@
   "vs": {
     "st": {
       "p2": "open",
-      "f-hukar": "optie"
+      "f-hukar": "optie",
+      "a1-thericles": "klaar",
+      "a1-gaius-paleis": "klaar",
+      "a1-anora-keuze": "klaar",
+      "a1-baenor": "skip",
+      "a1-basilisken": "skip"
     },
     "chk": {
       "a1-thericles": {
