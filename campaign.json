@@ -1242,7 +1242,8 @@
       "a1-basilisken": "skip",
       "a1-z-dwergen": "open",
       "a1-z-claus": "klaar",
-      "a1-z-festival": "skip"
+      "a1-z-festival": "skip",
+      "a1-z-geruchten": "klaar"
     },
     "chk": {
       "a1-thericles": {
@@ -1252,6 +1253,9 @@
       "a1-gaius-paleis": {
         "0": 1,
         "1": 1
+      },
+      "a1-z-geruchten": {
+        "0": 1
       }
     }
   },
