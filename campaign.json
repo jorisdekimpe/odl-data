@@ -1174,7 +1174,7 @@
         "mod": -1,
         "dex": -1,
         "ac": 12,
-        "hp": 38,
+        "hp": 30,
         "maxHp": 52,
         "isPlayer": false,
         "active": true,
@@ -1226,7 +1226,7 @@
         "active": true
       }
     ],
-    "current": 0,
+    "current": 1,
     "round": 4,
     "scene": "f-hukar"
   },
