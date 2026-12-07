@@ -1089,8 +1089,7 @@
         "hp": 20,
         "maxHp": 20,
         "isPlayer": true,
-        "active": true,
-        "cond": "unconscious"
+        "active": true
       },
       {
         "id": "pl_6",
@@ -1228,7 +1227,7 @@
         "active": true
       }
     ],
-    "current": 0,
+    "current": 2,
     "round": 5,
     "scene": "f-hukar"
   },
