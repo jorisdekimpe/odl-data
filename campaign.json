@@ -1174,10 +1174,10 @@
         "mod": -1,
         "dex": -1,
         "ac": 12,
-        "hp": 4,
+        "hp": 0,
         "maxHp": 52,
         "isPlayer": false,
-        "active": true,
+        "active": false,
         "side": "f",
         "node": "a1a",
         "sb": "basilisk",
@@ -1227,7 +1227,7 @@
         "active": true
       }
     ],
-    "current": 1,
+    "current": 2,
     "round": 6,
     "scene": "f-hukar"
   },
