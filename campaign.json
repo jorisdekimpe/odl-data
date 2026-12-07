@@ -1099,8 +1099,7 @@
         "hp": 20,
         "maxHp": 20,
         "isPlayer": true,
-        "active": true,
-        "cond": "unconscious"
+        "active": true
       },
       {
         "id": "pl_4",
