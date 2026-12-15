@@ -1159,7 +1159,7 @@
         "mod": 2,
         "dex": 2,
         "ac": 13,
-        "hp": 16,
+        "hp": 9,
         "maxHp": 30,
         "isPlayer": false,
         "active": true,
