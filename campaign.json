@@ -1210,26 +1210,6 @@
         "note": "Plat tegen de wanden; voordeel op Stealth (Chameleon Skin). Elke zes uur afgelost."
       },
       {
-        "id": "1797365747466_m0014z",
-        "name": "Troglodyte 3",
-        "base": "Troglodyte",
-        "num": 3,
-        "init": 12,
-        "roll": 12,
-        "mod": 0,
-        "dex": 0,
-        "ac": 11,
-        "hp": 13,
-        "maxHp": 13,
-        "isPlayer": false,
-        "active": true,
-        "side": "f",
-        "node": "f3",
-        "scene": "f3",
-        "sb": "troglodyte",
-        "note": "Plat tegen de wanden; voordeel op Stealth (Chameleon Skin). Elke zes uur afgelost."
-      },
-      {
         "id": "pl_1",
         "playerId": 1,
         "name": "Indy (Orelle)",
@@ -1260,7 +1240,7 @@
         "active": true
       }
     ],
-    "current": 0,
+    "current": 1,
     "round": 2,
     "scene": "f3"
   },
