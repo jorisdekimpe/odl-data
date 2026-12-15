@@ -1,8 +1,8 @@
 {
  "meta": {
   "titel": "De Zeven — verhaalstroom",
-  "stand": "Na sessie 6 (25/10, recap verwerkt 27/10): Labour 1 klaar, party level 3, terug in Estoria.",
-  "bijgewerkt": "2026-11-09",
+  "stand": "Na sessie 8 (07/12, recap verwerkt 14/12): Anora gered, Pythor's Hammer, party level 3, op weg naar de Mithral Forge.",
+  "bijgewerkt": "2026-12-14",
   "versie": 1
  },
  "spelers": [
@@ -1026,7 +1026,7 @@
    ],
    "doen": [
     "Ronde 1–2: de warband (7 centauren) charget. Charge-schade bij 30 ft. aanloop.",
-    "Orelles eerste dood (Joris): Gaius duikt op Argyn uit de wolken en gooit een javelin of lightning (+9; 1d6+5 piercing + 4d6 lightning; wie in de lijn staat DC 13 Dex of 4d6).",
+    "Orelles eerste dood (Joris, 08/12): Argyn zelf duikt uit de wolken op Orelle: bite + 2 claws (gem. 43) = massive damage. Geen breath weapon (de kegel doodt ook omstaanders). Haar divine boon (true resurrection) werkt meteen, vóór iemand de Scroll of Revivify gebruikt.",
     "Na ronde 2: de centauren draaien om. Gaius en Argyn zijn al weg."
    ],
    "vijanden": [
@@ -1038,13 +1038,12 @@
     {
      "k": "gaius",
      "q": 1,
-     "noot": "Op Argyn; één duik, dan weg"
+     "noot": "Op Argyn; spreekt, één duik, dan weg"
     },
     {
      "k": "argyn",
      "q": 1,
-     "noot": "Blijft in de wolken; vecht niet mee",
-     "opt": true
+     "noot": "Eén duik op Orelle (bite + 2 claws), dan terug de wolken in"
     }
    ],
    "haken": [
@@ -1071,12 +1070,11 @@
     }
    ],
    "dm": [
-    "Gaius is CR 8; hij blijft niet. Eén treffer, één boodschap, weg.",
+    "Gaius is CR 8; hij blijft niet. Eén duik, één boodschap, weg.",
+    "Kyrenos: na de eed van de Dragonlord is elke metallieke draak zijn 'bloed'. Argyn doodt zijn wapenbroeder.",
     "Gaat het naar de Mithral Forge: dezelfde avond ontmoeten ze Hukar's vriendelijke centauren. Speel dat contrast bewust."
    ],
-   "open": [
-    "Is Tiebe's gecorrigeerde profetie (Argyn/Gaius als tussenstap, Helios als echte prooi) al verstuurd? Zo niet: vóór deze scène."
-   ],
+   "open": [],
    "bron": "Boek Intro \"Event: The Centaur Warband\"; beslissing 25/10",
    "items": [
     {
