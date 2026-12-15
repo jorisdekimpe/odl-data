@@ -1343,13 +1343,6 @@
       "sessie": "3"
     },
     {
-      "id": "start-7",
-      "n": "Darmen van de priester (voor luitsnaren)",
-      "bij": "Apollodorus",
-      "bron": "Temple of the Oracle",
-      "sessie": "2"
-    },
-    {
       "id": "a1-mossy:madon-paddenstoelen",
       "n": "Madon-paddenstoelen",
       "bij": "party",
@@ -1365,17 +1358,9 @@
       "sessie": "5"
     },
     {
-      "id": "a1-mossy:sunril-bessen",
-      "n": "Sunril-bessen (werken als goodberries; een deel ging op na het gevecht met de maenads)",
-      "bij": "party",
-      "bron": "Ondergrondse tuin, Mossy Temple",
-      "mi": "sunril-berry",
-      "sessie": "5"
-    },
-    {
       "id": "a1-mossy:horn-of-balmytria",
       "n": "Horn of Balmytria",
-      "bij": "party",
+      "bij": "Dragini",
       "bron": "Feestzaal, Mossy Temple (voor Queen Vallus in Mytros) — sessie 8: door Volkan teruggegeven (lag bij de wapens in zijn werkplaats)",
       "mi": "horn-of-balmytria",
       "sessie": "6"
