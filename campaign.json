@@ -1160,26 +1160,6 @@
         "note": "Plat tegen de wanden; voordeel op Stealth (Chameleon Skin). Elke zes uur afgelost."
       },
       {
-        "id": "1797365747466_ejq2m4",
-        "name": "Troglodyte 4",
-        "base": "Troglodyte",
-        "num": 4,
-        "init": 18,
-        "roll": 18,
-        "mod": 0,
-        "dex": 0,
-        "ac": 11,
-        "hp": 3,
-        "maxHp": 13,
-        "isPlayer": false,
-        "active": true,
-        "side": "f",
-        "node": "f3",
-        "scene": "f3",
-        "sb": "troglodyte",
-        "note": "Plat tegen de wanden; voordeel op Stealth (Chameleon Skin). Elke zes uur afgelost."
-      },
-      {
         "id": "pl_5",
         "playerId": 5,
         "name": "Jarne (Apollodorus)",
@@ -1240,7 +1220,7 @@
         "active": true
       }
     ],
-    "current": 5,
+    "current": 6,
     "round": 2,
     "scene": "f3"
   },
