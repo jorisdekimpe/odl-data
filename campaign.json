@@ -1113,27 +1113,7 @@
         "id": "pl_1",
         "playerId": 1,
         "name": "Indy (Orelle)",
-        "init": 23,
-        "hp": 20,
-        "maxHp": 20,
-        "isPlayer": true,
-        "active": true
-      },
-      {
-        "id": "pl_5",
-        "playerId": 5,
-        "name": "Jarne (Apollodorus)",
-        "init": 20,
-        "hp": 20,
-        "maxHp": 20,
-        "isPlayer": true,
-        "active": true
-      },
-      {
-        "id": "pl_6",
-        "playerId": 6,
-        "name": "Jonas (Wauros)",
-        "init": 19,
+        "init": 21,
         "hp": 20,
         "maxHp": 20,
         "isPlayer": true,
@@ -1143,7 +1123,7 @@
         "id": "pl_4",
         "playerId": 4,
         "name": "Marthe (Dragini Led Vit)",
-        "init": 18,
+        "init": 21,
         "hp": 8,
         "maxHp": 8,
         "isPlayer": true,
@@ -1153,7 +1133,17 @@
         "id": "pl_3",
         "playerId": 3,
         "name": "Ruben (Dr. Sirius Reed / Smash)",
-        "init": 17,
+        "init": 18,
+        "hp": 20,
+        "maxHp": 20,
+        "isPlayer": true,
+        "active": true
+      },
+      {
+        "id": "pl_6",
+        "playerId": 6,
+        "name": "Jonas (Wauros)",
+        "init": 16,
         "hp": 20,
         "maxHp": 20,
         "isPlayer": true,
@@ -1180,6 +1170,26 @@
         "note": ""
       },
       {
+        "id": "pl_5",
+        "playerId": 5,
+        "name": "Jarne (Apollodorus)",
+        "init": 14,
+        "hp": 20,
+        "maxHp": 20,
+        "isPlayer": true,
+        "active": true
+      },
+      {
+        "id": "pl_2",
+        "playerId": 2,
+        "name": "Tiebe (Kyrenos Dragonbane)",
+        "init": 14,
+        "hp": 20,
+        "maxHp": 20,
+        "isPlayer": true,
+        "active": true
+      },
+      {
         "id": "1797363821174_rtfnd8",
         "name": "Troglodyte 1",
         "base": "Troglodyte",
@@ -1200,20 +1210,10 @@
         "note": ""
       },
       {
-        "id": "pl_2",
-        "playerId": 2,
-        "name": "Tiebe (Kyrenos Dragonbane)",
-        "init": 10,
-        "hp": 20,
-        "maxHp": 20,
-        "isPlayer": true,
-        "active": true
-      },
-      {
         "id": "pl_0",
         "playerId": 0,
         "name": "Laura (Ox)",
-        "init": 8,
+        "init": 9,
         "hp": 14,
         "maxHp": 14,
         "isPlayer": true,
@@ -1260,8 +1260,8 @@
         "note": ""
       }
     ],
-    "current": -1,
-    "round": 0,
+    "current": 0,
+    "round": 1,
     "scene": "f1"
   },
   "lvl": 3,
