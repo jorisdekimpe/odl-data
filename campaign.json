@@ -1159,7 +1159,7 @@
         "mod": 2,
         "dex": 2,
         "ac": 13,
-        "hp": 9,
+        "hp": 2,
         "maxHp": 30,
         "isPlayer": false,
         "active": true,
@@ -1200,7 +1200,7 @@
         "active": true
       }
     ],
-    "current": 1,
+    "current": 2,
     "round": 2,
     "scene": "f1"
   },
