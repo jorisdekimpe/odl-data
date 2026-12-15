@@ -1399,16 +1399,9 @@
     {
       "id": "a1-hoorn:burnished-dragonlord-coin",
       "n": "Burnished Dragonlord coin (Xander / de Ultros)",
-      "bij": "party",
+      "bij": "Orelle",
       "bron": "Aesop — tol voor Damon",
       "mi": "burnished-dragonlord-coin",
-      "sessie": "6"
-    },
-    {
-      "id": "a1-mossy:sieraden-uit-demetrias-kist",
-      "n": "Sieraden: 2 beschadigde kettingen (~50 gp per stuk), 2 intacte ringen, 2 beschadigde ringen (halve waarde)",
-      "bij": "party",
-      "bron": "Kist in Demetria's kamer (één ketting ging naar de smid voor Orelles harnas)",
       "sessie": "6"
     },
     {
@@ -1435,17 +1428,9 @@
       "mi": "javelin-of-lightning"
     },
     {
-      "id": "eigen-s7-polsmessen",
-      "n": "Verborgen polsmessen (door Volkan gemaakt)",
-      "bij": "iedereen",
-      "bron": "Volkan's Hall — om de fouillering voor het offer te omzeilen",
-      "sessie": "7",
-      "t": 1794484036975
-    },
-    {
       "id": "a1-feest:pythors-hammer",
       "n": "Pythor's Hammer",
-      "bij": "party",
+      "bij": "Sirius",
       "bron": "Scène: Feest bij de koning",
       "sessie": "8",
       "t": 1796674538204,
@@ -1454,7 +1439,7 @@
     {
       "id": "eigen-s8-revivify",
       "n": "Scroll of Revivify",
-      "bij": "party",
+      "bij": "Sirius",
       "bron": "Volkan, voor de reis naar de Mithral Forge",
       "sessie": "8",
       "t": 1797265389985
