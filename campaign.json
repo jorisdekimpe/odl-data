@@ -1150,26 +1150,6 @@
         "active": true
       },
       {
-        "id": "1797363821174_ar0z13",
-        "name": "Troglodyte Brute",
-        "base": "Troglodyte Brute",
-        "num": 1,
-        "init": 15,
-        "roll": 13,
-        "mod": 2,
-        "dex": 2,
-        "ac": 13,
-        "hp": 2,
-        "maxHp": 30,
-        "isPlayer": false,
-        "active": true,
-        "side": "f",
-        "node": "f1",
-        "scene": "f1",
-        "sb": "trog_brute",
-        "note": ""
-      },
-      {
         "id": "pl_5",
         "playerId": 5,
         "name": "Jarne (Apollodorus)",
