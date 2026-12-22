@@ -1149,7 +1149,7 @@
       "date": "2026-12-15",
       "sum": "Into the Mithral Mountains. Privéscènes vóór het vertrek: Apollodorus sprak via zijn ring met zijn grootvader Clovis en leerde dat zijn echte naam Merrick is; Wauros sprak via zijn medaillon met zijn grootmoeder en leerde dat zij een kind had met Sydon, die dat niet weet. De rest van de groep weet van geen van beide. Orelle haalde haar studded leather op bij de smidse en was vrolijk. Vertrek uit Estoria door de North Gate, langs de oude ertsweg naar de Mithral Mountains. Hukar en twaalf centauren omsingelden de Zeven; hij gaf toe dat Sydon hun bevolen had aan te vallen, maar koos ervoor dat niet te doen. Hij waarschuwde voor de troglodieten in de grotten bij de Great Falls, waar twee van zijn centauren verdwenen, en gaf een ivoren hoorn: blazen op de oever van de Arkelon als hun lot bekend is. Verderop eiste Gaius op een zilveren draak dat ze hun queeste opgaven en zich aan Sydon onderwierpen; Sydon leek door hem te spreken. Een klap van boven doodde Orelle. Ze kwam weer tot leven en een vrouwenstem lachte: \"That's one.\" Niemand begreep wat er gebeurd was; Orelle is weer verdrietig. Bij de Great Falls van Arkelon herkende Apollodorus de vier stenen handen als die van Kentimane; Orelle liet er een klein offer achter. Gevecht met drie troglodieten en een brute (F1): Orelle, Dragini en Kyrenos doodden de kleinere, Wauros de brute. Bij de splitsing kozen ze de grotten (F2), waar vier gecamoufleerde troglodieten hen in een hinderlaag lokten (F3, gewonnen). In de gevangenenput (F4): een half verbrand centaurenlichaam boven een vuur en een levende centaur in een kooi, gepord door troglodieten.",
       "cliff": "F4, de gevangenenput: Orelle werpt haar speer. Het gevecht moet nog beginnen. Volgens het boek leeft Hirak (aan het spit) nog en sterft hij binnen vijf rondes zonder heling; Kaluk zit in de kooi; twee brutes zitten verborgen tegen de wanden.",
-      "notes": "Recap gelezen op 22/12 in de online Homebrewery-versie ('Session Nine: Into the Mithral Mountains'), via een samenvattende weergave. Volgorde aan tafel volgens de recap: eerst Hukar, dan Gaius. De recap vermeldt geen charge van de centaurenwarband, noemt de draak niet bij naam en noemt geen gebruik van de Scroll of Revivify. Niet in de recap: wie de ivoren hoorn draagt. De spelers weten niet van wie de vrouwenstem was. DM: teller Orelle 1 van 3."
+      "notes": "Recap gelezen op 22/12 in de online Homebrewery-versie ('Session Nine: Into the Mithral Mountains'), via een samenvattende weergave. Volgorde aan tafel volgens de recap: eerst Hukar, dan Gaius. Bevestigd door Joris (22/12): de charge van de centaurenwarband is niet gespeeld en wordt overgeslagen. De recap noemt de draak niet bij naam en vermeldt geen gebruik van de Scroll of Revivify. Sirius (Reed) draagt de ivoren hoorn (Joris, 22/12). De spelers weten niet van wie de vrouwenstem was. DM: teller Orelle 1 van 3."
     }
   ],
   "nfilt": "Prologue",
@@ -1267,7 +1267,7 @@
       "a1-rots": "klaar",
       "a1-feest": "klaar",
       "a1-volkan": "klaar",
-      "a1-warband": "klaar",
+      "a1-warband": "skip",
       "f-weg": "klaar",
       "f-falls": "klaar",
       "f1": "klaar",
@@ -1415,7 +1415,7 @@
     {
       "id": "f-hukar:ivoren-hoorn",
       "n": "Ivoren hoorn",
-      "bij": "party",
+      "bij": "Sirius",
       "bron": "Hukar — blazen op de oever van de Arkelon als het lot van zijn twee centauren bekend is",
       "sessie": "9"
     }
